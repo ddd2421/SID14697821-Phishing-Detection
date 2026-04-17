@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1-Score (%)
+Naive Bayes,95.7,95.58,95.77,95.68
+Logistic Regression,95.7,95.58,95.77,95.68
+Support Vector Machine,95.6,95.57,95.57,95.57
+Random Forest,95.7,95.58,95.77,95.68
